@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliBot - AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <header class="chat-header">
+    <div class="bot-icon">AI</div>
+    <div>
+        <h2>IntelliBot</h2>
+        <p>AI Chat Assistant | Online</p>
+    </div>
+    <button class="clear-btn" onclick="clearChat()">Clear Chat</button>
+</header>
+
+        <main class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                Hello! 👋 Welcome to IntelliBot.
+                How can I help you today?
+            </div>
+        </main>
+
+        <div class="suggestions">
+            <button onclick="sendSuggestion('What is Java?')">What is Java?</button>
+            <button onclick="sendSuggestion('What is Python?')">What is Python?</button>
+            <button onclick="sendSuggestion('Help me')">Help</button>
+        </div>
+
+        <form class="input-area" onsubmit="sendMessage(event)">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message here..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="sendBtn">Send</button>
+        </form>
+
+        <footer>
+            Powered by Java & Spring Boot
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
