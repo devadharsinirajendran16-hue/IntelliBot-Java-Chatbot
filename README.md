@@ -36,7 +36,8 @@ On Windows PowerShell, use:
 .\mvnw.cmd spring-boot:run
 ```
 
-4. Open http://localhost:8080 in your browser.
+4. - Live Demo: https://intellibot-java-chatbot.onrender.com — anyone can access it.
+- Local Setup: http://localhost:8080 — works only on your computer while the Spring Boot application is running.
 
 ## Working Principle
 The chatbot uses rule-based keyword matching to identify user questions and return predefined responses.
